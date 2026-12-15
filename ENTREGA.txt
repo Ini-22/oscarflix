@@ -1,0 +1,19 @@
+PASOS PARA ENTREGAR OSCARFLIX
+
+1. Descomprime el ZIP.
+2. Abre la carpeta en VS Code.
+3. Ejecuta: npm install
+4. Ejecuta: npm run dev y revisa http://localhost:3000
+5. Ejecuta: npm test
+6. Ejecuta: npm run build
+7. Corrige cualquier error antes de entregar.
+8. Inicializa Git y crea al menos cinco commits progresivos (no un único volcado).
+9. Sube el repositorio a GitHub como público.
+10. Despliega en Vercel y añade la URL al README.
+11. Entrega la URL de GitHub en WebI Arena y Blackboard.
+
+IMPORTANTE:
+- El catálogo está delimitado a las nominadas a Mejor Película.
+- Las sinopsis son textos editoriales breves, no textos oficiales de la Academia.
+- Revisa los datos y entiende el código: la defensa se hace sin tener el código delante.
+- En el README, completa la sección de supervisión de IA con las comprobaciones y correcciones que realmente hayas hecho.
